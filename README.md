@@ -1,5 +1,5 @@
 # Uživatelská příručka sady programů JVLAK
-![obrazek](uploads/5d6971c6fbc092e59ba1aa7287057015/obrazek.png)
+<img width="802" height="632" alt="obrazek" src="https://github.com/user-attachments/assets/7066cafb-b613-418f-83d2-40992372e2cb" />
 
 ## Úvod
 
@@ -75,7 +75,7 @@ Z každého menu se lze dostat na menu předchozí. Pokud hráč opustí hru kl�
 V menu pro připojení k serveru lze zadat adresu nebo název hostitele serveru a port ve standardní notaci ```hostname:port```. Pokud připojení k serveru proběhne úspěšně je uživateli zobrazeno tzv. lobby. V lobby
 jsou vidět všichni připojení hráči a jejich stav.
 
-![obrazek](uploads/7b8a3d095951b68574cf11e2a31f4a9f/obrazek.png)
+<img width="802" height="632" alt="obrazek" src="https://github.com/user-attachments/assets/4b492a87-d483-4380-a265-675c81772e49" />
 
 Pokud jsou všichni hráči ve stavu **připraven** hra začíná. Po dokončení hry jsou hráči navráceni opět do lobby a čeká se až všichni potvrdí, že jsou připraveni. Pokud se na serveru hraje kampaň a hráči úspěšně dokončili předchozí scénu hraje se další scéna v pořadí. Pokud žádný z hráčů nedokončil předchozí scénu tak se scéna opakuje.
 
