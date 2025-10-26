@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Server" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="cz.sigsegv.jvlak.server.Main" />
+    <module name="JVlak" />
+    <option name="PROGRAM_PARAMETERS" value="--scene scenes/Scene01.scn" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
